@@ -134,27 +134,34 @@ def scene(draw, kind, x, y, w, h):
     draw.rectangle([x, y, x + w, y + h], fill=(238, 233, 220), outline=RULE, width=2)
     cx, cy = x + w // 2, y + h // 2
     if kind == "tower":
-        base = y + h - 12
+        base = y + h - 10
         # side buildings
-        for bx, bw_, bh_ in ((x + 30, 70, 34), (x + 110, 54, 48), (x + w - 170, 60, 42), (x + w - 100, 72, 30)):
+        for bx, bw_, bh_ in ((x + 26, 64, 30), (x + 98, 50, 44), (x + w - 164, 56, 38), (x + w - 96, 68, 26)):
             draw.rectangle([bx, base - bh_, bx + bw_, base], fill=TEAL)
-            for wy in range(base - bh_ + 7, base - 6, 11):
-                draw.rectangle([bx + 7, wy, bx + 12, wy + 4], fill=(255, 240, 190))
-        # Faisaliah-style tower: tapered shaft, pyramid cap, globe notch
-        tx = cx - 26
-        draw.polygon([(tx, base), (tx + 10, y + 26), (tx + 42, y + 26), (tx + 52, base)], fill=NAVY)
-        draw.polygon([(tx + 10, y + 26), (cx, y + 6), (tx + 42, y + 26)], fill=NAVY)
-        draw.ellipse([cx - 7, y + 30, cx + 7, y + 44], fill=GOLD)
-        for wy in range(y + 50, base - 8, 12):
-            draw.rectangle([cx - 3, wy, cx + 3, wy + 5], fill=(255, 240, 190))
+            for wy in range(base - bh_ + 6, base - 5, 10):
+                draw.rectangle([bx + 6, wy, bx + 11, wy + 4], fill=(255, 240, 190))
+        # Faisaliah-style tower: tall tapered shaft, pyramid cap, globe notch
+        tx = cx - 38
+        draw.polygon([(tx, base), (tx + 14, y + 20), (tx + 62, y + 20), (tx + 76, base)], fill=NAVY)
+        draw.polygon([(tx + 14, y + 20), (cx, y + 3), (tx + 62, y + 20)], fill=NAVY)
+        draw.ellipse([cx - 9, y + 24, cx + 9, y + 42], fill=GOLD)
+        for wy in range(y + 48, base - 7, 11):
+            draw.rectangle([cx - 4, wy, cx + 4, wy + 5], fill=(255, 240, 190))
+        # fireball burst on the tower's left flank
+        fx, fy = tx + 8, y + 48
+        for ang in range(0, 360, 30):
+            x2 = fx + int(17 * math.cos(math.radians(ang)))
+            y2 = fy + int(13 * math.sin(math.radians(ang)))
+            draw.line([fx, fy, x2, y2], fill=(230, 126, 34), width=3)
+        draw.ellipse([fx - 8, fy - 7, fx + 8, fy + 7], fill=(245, 176, 65), outline=RED, width=2)
         # drone approaching from the left with a dotted trail
-        dx, dy = x + 64, y + 22
+        dx, dy = x + 66, y + 20
         for i in range(5):
-            px = dx - 14 - i * 11
+            px = dx - 16 - i * 11
             draw.ellipse([px - 2, dy + i - 2, px + 2, dy + i + 2], fill=RED)
-        draw.line([dx - 12, dy, dx + 12, dy], fill=INK, width=2)
-        draw.line([dx, dy - 6, dx, dy + 6], fill=INK, width=2)
-        draw.ellipse([dx - 4, dy - 4, dx + 4, dy + 4], fill=RED, outline=INK, width=1)
+        draw.line([dx - 14, dy, dx + 14, dy], fill=INK, width=2)
+        draw.line([dx, dy - 7, dx, dy + 7], fill=INK, width=2)
+        draw.ellipse([dx - 5, dy - 5, dx + 5, dy + 5], fill=RED, outline=INK, width=1)
         draw.line([x + 10, base, x + w - 10, base], fill=INK, width=3)
     elif kind == "globe":
         r = min(w, h) // 2 - 10
