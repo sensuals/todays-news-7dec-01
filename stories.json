@@ -1,0 +1,149 @@
+{
+ "agenda": [
+  {
+   "text": "Wall Street's first 23/5 overnight session opens",
+   "time": "02:00"
+  },
+  {
+   "text": "Indonesia releases November foreign reserves",
+   "time": "03:00"
+  },
+  {
+   "text": "Eurozone Q3 GDP, third estimate (Eurostat)",
+   "time": "10:00"
+  },
+  {
+   "text": "Six Canadian by-elections: polls open",
+   "time": "14:30"
+  },
+  {
+   "text": "SpaceX OneWeb 21 launch window, Vandenberg",
+   "time": "15:50"
+  },
+  {
+   "text": "Pearl Harbor 85th ceremony (preview)",
+   "time": "17:50"
+  }
+ ],
+ "also": [
+  {
+   "headline": "Plateau Death Toll Rises to 80",
+   "body": "Nigeria's Plateau toll rose to 80 on Sunday, local officials said, up from 30.",
+   "source": "Reuters",
+   "date": "Mon 7 Dec"
+  },
+  {
+   "headline": "Aleppo to Draw 500 MW From Turkish Grid",
+   "body": "The Birecik-Aleppo line reaches full capacity in two weeks, for a million-plus homes.",
+   "source": "Reuters",
+   "date": "Mon 7 Dec"
+  }
+ ],
+ "background": [
+  {
+   "headline": "Verstappen Steals Abu Dhabi Finale",
+   "body": "He passed Piastri on the penultimate lap and won by 1.672s. Antonelli third; Norris under review.",
+   "source": "Formula1.com",
+   "date": "Sun 6 Dec"
+  },
+  {
+   "headline": "Chelsea Rout 10-Man Liverpool 3-0",
+   "body": "Caicedo, Emegha and Estevao scored Saturday after Barcola's red card.",
+   "source": "Xinhua",
+   "date": "Sat 5 Dec"
+  }
+ ],
+ "edition": "Early Monday edition · compiled 00:10 UTC",
+ "footer": "Early Monday edition, compiled 00:10 UTC. Monday times are UTC. Sources named on each story. One page, one day: Monday 7 December 2026.",
+ "groups": [
+  {
+   "stories": [
+    {
+     "body": "Zelenskiy urged the US on Sunday to force Putin to negotiate, after weekend strikes killed at least 12 and hit Kyiv and the Kaniv dam.",
+     "date": "Mon 7 Dec",
+     "headline": "Kyiv Asks Washington to Drop 'Soft Steps'",
+     "scene": "scales",
+     "source": "Reuters"
+    },
+    {
+     "body": "Israel said it killed Hamas chief Nafez Sbeih overnight; Hamas had not confirmed it. Floods damaged 20,000+ displacement tents, officials say.",
+     "date": "Mon 7 Dec",
+     "headline": "Israel Says Hamas Military Chief Killed",
+     "scene": "storm",
+     "source": "Reuters"
+    }
+   ],
+   "title": "WORLD"
+  },
+  {
+   "stories": [
+    {
+     "body": "Five US exchanges open their first overnight session at 02:00 UTC Monday, so Asia-hours trading reacts first to Riyadh and weak payrolls.",
+     "date": "Mon 7 Dec",
+     "headline": "Wall Street Starts Trading 23 Hours a Day",
+     "scene": "market",
+     "source": "Barron's"
+    },
+    {
+     "body": "Payrolls fell 6,000 in November. The S&P 500 dropped 1.47% Friday; Nvidia fell 7.8% on reports it may delay a filing. Fed: Wednesday.",
+     "date": "Mon 7 Dec",
+     "headline": "Payrolls Fall, AI Stocks Slide Before Fed Week",
+     "scene": "chart",
+     "source": "Barron's"
+    }
+   ],
+   "title": "ECONOMY"
+  },
+  {
+   "stories": [
+    {
+     "body": "A 2,000 kg car bomb hit Barrick's Reko Diq project. At least eight workers and a soldier died; 19 hostages were freed. Barrick suspended operations.",
+     "date": "Mon 7 Dec",
+     "headline": "2,000kg Bomb, Hostages at Giant Copper-Gold Mine",
+     "scene": "globe",
+     "source": "Reuters"
+    },
+    {
+     "body": "A Falcon 9 is set to lift 32 Eutelsat OneWeb satellites from Vandenberg at 15:50 UTC Monday. Status was go on Sunday.",
+     "date": "Mon 7 Dec",
+     "headline": "32 OneWeb Satellites Set for Monday Launch",
+     "scene": "rocket",
+     "source": "Launch Library 2"
+    }
+   ],
+   "title": "ASIA & BEYOND"
+  }
+ ],
+ "lead": {
+  "body": "A Reuters reporter saw the drone fly low and hit the tower in a busy commercial district, with an explosion and fireball. The Saudi-led coalition said initial assessments reported no injuries; damage was still unclear and the Houthis had not yet claimed the strike. Saudi shares fell 0.3% on Sunday.",
+  "caption": "The Faisaliah Tower, 267 m, completed in 2000: offices, mall, hotel, apartments.",
+  "date": "Mon 7 Dec",
+  "headline": "Drone Hits Riyadh Landmark as Houthi Threat Comes True",
+  "kicker": "LEAD STORY · MIDDLE EAST",
+  "scene": "tower",
+  "source": "Reuters",
+  "standfirst": "A drone struck the 267-metre Faisaliah Tower on Sunday, a day after the Houthis named it a target."
+ },
+ "numbers": [
+  {
+   "label": "Faisaliah Tower struck in Riyadh",
+   "value": "267 m"
+  },
+  {
+   "label": "car bomb at the Reko Diq mine, Pakistan",
+   "value": "2,000 kg"
+  },
+  {
+   "label": "Plateau death toll, Nigeria",
+   "value": "80"
+  },
+  {
+   "label": "Turkish power for Aleppo, Syria",
+   "value": "500 MW"
+  },
+  {
+   "label": "Klaebo World Cup wins, a new record",
+   "value": "115"
+  }
+ ]
+}
