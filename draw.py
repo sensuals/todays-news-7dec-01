@@ -148,7 +148,7 @@ def scene(draw, kind, x, y, w, h):
         for wy in range(y + 48, base - 7, 11):
             draw.rectangle([cx - 4, wy, cx + 4, wy + 5], fill=(255, 240, 190))
         # fireball burst on the tower's left flank
-        fx, fy = tx + 8, y + 48
+        fx, fy = tx + 6, y + 60
         for ang in range(0, 360, 30):
             x2 = fx + int(17 * math.cos(math.radians(ang)))
             y2 = fy + int(13 * math.sin(math.radians(ang)))

@@ -27,16 +27,16 @@
  ],
  "also": [
   {
-   "headline": "Five Tankers Burn in Hormuz, Iran Says",
-   "body": "Iran says five tankers burned Saturday; UKMTO logged strikes off Fujairah. Brent: $91.63.",
-   "source": "AP",
-   "date": "Mon 7 Dec"
+   "headline": "Kyiv Asks Washington to Drop 'Soft Steps'",
+   "body": "Weekend strikes killed at least 12 and hit the Kaniv dam; Zelenskiy wants Putin forced to negotiate.",
+   "source": "Reuters",
+   "date": "Sun 6 Dec"
   },
   {
    "headline": "Eisenkot Races the Midnight Deadline",
    "body": "His bloc holds 47 of 120 Knesset seats and needs 61. A confidence vote follows this week.",
    "source": "AP",
-   "date": "Mon 7 Dec"
+   "date": "Sun 6 Dec"
   }
  ],
  "background": [
@@ -54,20 +54,20 @@
   }
  ],
  "edition": "Early Monday edition · compiled 00:10 UTC",
- "footer": "Early Monday edition, compiled 00:10 UTC. Monday times are UTC. Sources named on each story. One page, one day: Monday 7 December 2026.",
+ "footer": "Early Monday edition, compiled 00:10 UTC. Sunday events carry Sunday dates; Monday items are agenda and decisions. One page, one day: Monday 7 December 2026.",
  "groups": [
   {
    "stories": [
     {
-     "body": "Zelenskiy urged the US on Sunday to force Putin to negotiate, after weekend strikes killed at least 12 and hit Kyiv and the Kaniv dam.",
-     "date": "Mon 7 Dec",
-     "headline": "Kyiv Asks Washington to Drop 'Soft Steps'",
-     "scene": "scales",
-     "source": "Reuters"
+     "headline": "Five Tankers Burn in Hormuz, Iran Says",
+     "body": "Iran says five tankers burned after explosions in the eastern strait Saturday; UKMTO logged strikes off Fujairah. Brent: $91.63.",
+     "source": "AP",
+     "date": "Sat 5 Dec",
+     "scene": "strait"
     },
     {
      "body": "Israel said it killed Hamas chief Nafez Sbeih overnight; Hamas had not confirmed it. Floods damaged 20,000+ displacement tents, officials say.",
-     "date": "Mon 7 Dec",
+     "date": "Sun 6 Dec",
      "headline": "Israel Says Hamas Military Chief Killed",
      "scene": "storm",
      "source": "Reuters"
@@ -78,17 +78,17 @@
   {
    "stories": [
     {
+     "headline": "Payrolls Fall, Bitcoin Rebounds Before Fed Week",
+     "body": "Payrolls fell 6,000 in November and the S&P 500 dropped 1.47% Friday. Bitcoin rebounded to $46,769 Sunday from a $40,833 low. Fed: Wednesday.",
+     "source": "Barron's/Bloomberg",
+     "date": "Mon 7 Dec",
+     "scene": "chart"
+    },
+    {
      "body": "Five US exchanges open their first overnight session at 02:00 UTC Monday, so Asia-hours trading reacts first to Riyadh and weak payrolls.",
      "date": "Mon 7 Dec",
      "headline": "Wall Street Starts Trading 23 Hours a Day",
      "scene": "market",
-     "source": "Barron's"
-    },
-    {
-     "body": "Payrolls fell 6,000 in November; the S&P 500 dropped 1.47% Friday. Bitcoin rebounded to $46,769 Sunday from a $40,833 low. Fed: Wednesday.",
-     "date": "Mon 7 Dec",
-     "headline": "Payrolls Fall, AI Stocks Slide Before Fed Week",
-     "scene": "chart",
      "source": "Barron's"
     }
    ],
@@ -98,7 +98,7 @@
    "stories": [
     {
      "body": "A 2,000 kg car bomb hit Barrick's Reko Diq project. At least eight workers and a soldier died; 19 hostages were freed. Barrick suspended operations.",
-     "date": "Mon 7 Dec",
+     "date": "Sun 6 Dec",
      "headline": "2,000kg Bomb, Hostages at Giant Copper-Gold Mine",
      "scene": "globe",
      "source": "Reuters"
@@ -117,8 +117,8 @@
  "lead": {
   "body": "A Reuters reporter saw the drone fly low and hit the tower in a busy commercial district, with an explosion and fireball. AP cited a regional official attributing the strike to the Houthis, who had not yet claimed it. The Saudi-led coalition said initial assessments reported no injuries; damage was still unclear. Saudi shares fell 0.3% on Sunday.",
   "caption": "The Faisaliah Tower, 267 m, completed in 2000: offices, mall, hotel, apartments.",
-  "date": "Mon 7 Dec",
-  "headline": "Drone Hits Riyadh Landmark as Houthi Threat Comes True",
+  "date": "Sun 6 Dec",
+  "headline": "Drone Hits Riyadh Tower Houthis Had Named",
   "kicker": "LEAD STORY · MIDDLE EAST",
   "scene": "tower",
   "source": "Reuters",
@@ -145,5 +145,6 @@
    "value": "61 seats",
    "label": "Eisenkot target (bloc: 47)"
   }
- ]
+ ],
+ "edition_note": "Early Monday edition, compiled 00:10 UTC. Sunday events carry Sunday dates; Monday items are agenda and decisions. Sources named on each story."
 }
